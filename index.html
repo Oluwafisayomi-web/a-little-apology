@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A Little Apology ❤️</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    background: #fff8f7;
+    color: #423333;
+    overflow-x: hidden;
+}
+
+section {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 30px 20px;
+    text-align: center;
+}
+
+.hero {
+    background: linear-gradient(135deg, #fff0ef, #ffe0e5);
+}
+
+.tag {
+    color: #c56b79;
+    font-size: 13px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+}
+
+h1, h2 {
+    font-family: 'Playfair Display', serif;
+}
+
+.hero h1 {
+    font-size: clamp(40px, 8vw, 75px);
+    max-width: 750px;
+    line-height: 1.15;
+    margin-bottom: 25px;
+}
+
+.hero p {
+    max-width: 480px;
+    line-height: 1.8;
+    color: #775f62;
+    margin-bottom: 35px;
+}
+
+button {
+    border: none;
+    cursor: pointer;
+    font-family: inherit;
+    transition: 0.3s ease;
+}
+
+.primary-btn {
+    background: #c96f80;
+    color: white;
+    padding: 15px 32px;
+    border-radius: 30px;
+    font-size: 15px;
+}
+
+.primary-btn:hover {
+    background: #a94e61;
+    transform: translateY(-3px);
+}
+
+.apology {
+    background: #fffaf8;
+}
+
+.apology h2 {
+    font-size: clamp(35px, 6vw, 55px);
+    margin-bottom: 25px;
+    color: #a95768;
+}
+
+.message {
+    max-width: 570px;
+    line-height: 2;
+    font-size: 16px;
+    color: #685457;
+}
+
+.message p {
+    margin-bottom: 18px;
+}
+
+.heart {
+    font-size: 45px;
+    margin-bottom: 20px;
+}
+
+.memory {
+    background: #fcecef;
+}
+
+.memory h2 {
+    font-size: clamp(35px, 6vw, 55px);
+    margin-bottom: 20px;
+}
+
+.memory p {
+    max-width: 500px;
+    line-height: 1.9;
+    color: #775f62;
+}
+
+.forgive {
+    background: linear-gradient(135deg, #ffe9ec, #fff5f2);
+}
+
+.forgive h2 {
+    font-size: clamp(35px, 7vw, 60px);
+    margin-bottom: 15px;
+}
+
+.forgive p {
+    color: #80676a;
+    margin-bottom: 35px;
+}
+
+.buttons {
+    position: relative;
+    width: 300px;
+    height: 65px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+}
+
+.choice {
+    padding: 14px 35px;
+    border-radius: 30px;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.yes {
+    background: #c96f80;
+    color: white;
+    position: relative;
+    z-index: 2;
+}
+
+.no {
+    background: #e8dadd;
+    color: #765b60;
+    position: relative;
+    z-index: 1;
+}
+
+.success {
+    display: none;
+    margin-top: 35px;
+    animation: appear 0.7s ease;
+}
+
+.success h2 {
+    color: #bd6477;
+    font-size: 35px;
+}
+
+.success p {
+    margin-top: 15px;
+    line-height: 1.8;
+}
+
+footer {
+    padding: 25px;
+    text-align: center;
+    background: #fff8f7;
+    color: #a78b90;
+    font-size: 12px;
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media(max-width: 500px) {
+    .message {
+        font-size: 14px;
+    }
+
+    .buttons {
+        width: 280px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- HERO SECTION -->
+<section class="hero">
+
+    <div class="tag">A little something for you ❤️</div>
+
+    <h1>I have something to tell you...</h1>
+
+    <p>
+        I know things haven't exactly been perfect,
+        but there's something I've been meaning to say.
+        So, just give me a minute.
+    </p>
+
+    <button class="primary-btn"
+    onclick="document.getElementById('apology').scrollIntoView({behavior:'smooth'})">
+        Continue ❤️
+    </button>
+
+</section>
+
+
+<!-- APOLOGY SECTION -->
+<section class="apology" id="apology">
+
+    <div class="heart">🥺</div>
+
+    <h2>I'm Sorry.</h2>
+
+    <div class="message">
+
+        <p>
+            First of all, I want you to know that I'm genuinely sorry.
+            Whatever happened, I understand that I may have hurt you,
+            and that was never what I wanted.
+        </p>
+
+        <p>
+            I might not always get things right, and sometimes
+            I may not even realise how my actions affect the people
+            around me.
+        </p>
+
+        <p>
+            But that doesn't mean I don't care.
+            I do, and I wouldn't be making this little website
+            if our friendship didn't mean something to me.
+        </p>
+
+        <p>
+            I'm not here to make excuses. I just want to apologise
+            and hopefully make things right.
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- FRIENDSHIP SECTION -->
+<section class="memory">
+
+    <div class="heart">💗</div>
+
+    <h2>One More Thing...</h2>
+
+    <p>
+        Life is already complicated enough.
+        I don't want something we can work through
+        to become the reason we stop being good to each other.
+
+        I value you, I value our friendship,
+        and I genuinely hope we can move past this.
+    </p>
+
+</section>
+
+
+<!-- FORGIVENESS SECTION -->
+<section class="forgive" id="forgive">
+
+    <div class="tag">Okay, important question...</div>
+
+    <h2>Do you forgive me? 🥹</h2>
+
+    <p>Choose wisely. Your answer means a lot. 😂</p>
+
+    <div class="buttons" id="buttonArea">
+
+        <button class="choice yes" id="yesBtn">
+            YES ❤️
+        </button>
+
+        <button class="choice no" id="noBtn">
+            NO 💔
+        </button>
+
+    </div>
+
+    <div class="success" id="success">
+
+        <div class="heart">🥳❤️</div>
+
+        <h2>YAYYYYY!</h2>
+
+        <p>
+            I knew you had it in you. 😂❤️
+            <br><br>
+            Thank you for forgiving me.
+            Now let's put this behind us
+            and make more beautiful memories.
+        </p>
+
+    </div>
+
+</section>
+
+
+<footer>
+    Made with love, a little guilt, and a lot of hope. ❤️
+</footer>
+
+
+<script>
+
+const yesBtn = document.getElementById("yesBtn");
+const noBtn = document.getElementById("noBtn");
+const buttonArea = document.getElementById("buttonArea");
+const success = document.getElementById("success");
+
+let noAttempts = 0;
+
+
+// THE NO BUTTON ESCAPE TRICK
+function escapeNo() {
+
+    noAttempts++;
+
+    const area = buttonArea.getBoundingClientRect();
+    const no = noBtn.getBoundingClientRect();
+
+    // Move YES directly over NO
+    yesBtn.style.position = "absolute";
+
+    yesBtn.style.left =
+        (no.left - area.left) + "px";
+
+    yesBtn.style.top =
+        (no.top - area.top) + "px";
+
+    yesBtn.style.zIndex = "10";
+
+    // Make NO move somewhere else
+    noBtn.style.position = "absolute";
+
+    const maxX = buttonArea.clientWidth - noBtn.offsetWidth;
+    const maxY = buttonArea.clientHeight - noBtn.offsetHeight;
+
+    const randomX = Math.random() * Math.max(0, maxX);
+    const randomY = Math.random() * Math.max(0, maxY);
+
+    noBtn.style.left = randomX + "px";
+    noBtn.style.top = randomY + "px";
+
+    // A little extra drama 😂
+    if (noAttempts === 3) {
+        noBtn.innerText = "Are you sure? 😭";
+    }
+
+    if (noAttempts === 5) {
+        noBtn.innerText = "Please now 😂";
+    }
+
+    if (noAttempts >= 7) {
+        noBtn.innerText = "Just press YES 😭";
+    }
+}
+
+
+// Desktop interaction
+noBtn.addEventListener("mouseenter", escapeNo);
+
+// Mobile interaction
+noBtn.addEventListener("touchstart", function(e) {
+    e.preventDefault();
+    escapeNo();
+});
+
+
+// YES BUTTON
+yesBtn.addEventListener("click", function() {
+
+    buttonArea.style.display = "none";
+
+    document.querySelector(".forgive p").style.display = "none";
+
+    success.style.display = "block";
+
+    // Celebrate with hearts
+    for(let i = 0; i < 20; i++) {
+        const heart = document.createElement("div");
+
+        heart.innerHTML = "❤️";
+        heart.style.position = "fixed";
+        heart.style.left = Math.random() * 100 + "vw";
+        heart.style.top = Math.random() * 100 + "vh";
+        heart.style.fontSize = "25px";
+        heart.style.pointerEvents = "none";
+        heart.style.zIndex = "100";
+
+        document.body.appendChild(heart);
+
+        setTimeout(() => heart.remove(), 2500);
+    }
+
+});
+
+</script>
+
+</body>
+</html>
